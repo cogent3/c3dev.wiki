@@ -1,29 +1,18 @@
 ## From within the project root
 
-```
-$ cd <to PyCogent3>
-$ ./run_tests
-```
-
-You can make the tests allow standard out using 
+Just run the tests using python 3.7
 
 ```
-$ ./run_tests --output-ok
+$ cd <to Cogent3>
+$ tox -e py37
 ```
 
-You can see which tests are being run
+OR, directly using `pytest`
 
 ```
-$ ./run_tests --verbose
+$ cd <to Cogent3>/tests
+$ pytest
 ```
-
-## From within the tests directory
-
-```
-$ python alltests.py
-```
-
-This is **not** exactly the same as `run_tests`, since the latter ensures you are testing against the library version in the same directory as itself. the `alltests` approach uses an *installed* PyCogent3.
 
 ## Running a single test module
 
@@ -31,5 +20,13 @@ Because of dependencies on the `tests/data` directory, you can only run individu
 
 ```
 $ cd <to PyCogent3/tests>
-$ python test_core/test_alignment.py
+$ pytest test_util
+```
+
+## Running a single test method
+
+Testing one method in a file
+
+```
+$ pytest -k test_union_value_dict
 ```
