@@ -10,6 +10,8 @@ We will update these instructions for our new home on GitHub soon!
 
 # Useful references
 
+[[Coding Style]]
+
 [[Configuring Mercurial]]
 
 [[Useful mercurial commands]]
