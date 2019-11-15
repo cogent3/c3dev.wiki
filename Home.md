@@ -40,7 +40,7 @@ The directory `tests/data` contains a number of sample files that are useful for
 
 See [the numpy guidelines](https://numpydoc.readthedocs.io/en/latest/format.html)
 
-# Style for mercurial commit messages
+# Style for commit messages
 
 Commit message formatting follows that of [numpy](http://docs.scipy.org/doc/numpy/dev/gitwash/development_workflow.html). Replicated below for convenience.
 
