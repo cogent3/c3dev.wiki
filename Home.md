@@ -8,6 +8,10 @@
 
 [[Running the Cogent test suite]]
 
+# Contributing!
+
+[[How to Write Documentation]]
+
 # Useful references
 
 [[Coding Style]]
@@ -15,8 +19,6 @@
 [[Configuring Mercurial]]
 
 [[Useful mercurial commands]]
-
-[[Writing documentation]]
 
 [[Cautionary notes for development]]
 
