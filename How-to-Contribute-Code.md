@@ -1,0 +1,23 @@
+## Pick an issue
+
+For a first time contributor, we prefer you pick an issue labelled as a good first issue. [GitHub makes this easy for you to find](https://github.com/cogent3/cogent3/contribute).
+
+## Install Cogent3
+
+This means forking. See the wiki page on [[Installing Cogent3 for development]] for more details.
+
+All such fixes are pushed to the `develop` branch, but if you stick with defaults when forking etc.. then this will happen automatically.
+
+## Tackle issue
+
+- Raise any questions regarding clarity on the reported issue.
+- Write tests that expose bugs, or, if addressing a bug-report, putting a minimum working example in the corresponding test module.
+- Adhere to the [[Coding Style]] guidelines and to run `black` and `isort` before committing.
+
+Note: all tests live under `Cogent3/tests` with test directory structure and test module names largely mirroring those under Cogent3/src/cogent3`.
+
+Don't be afraid to ask for detailed guidance for your first contribution! We want you to have a good experience so you will keep helping 😁!
+
+## When the test suite passes on your machine...
+
+Make a pull request. This will trigger the test suite on all OSes and for the supported versions of Python.
