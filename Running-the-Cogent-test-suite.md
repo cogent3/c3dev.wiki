@@ -1,10 +1,10 @@
 ## From within the project root
 
-Just run the tests using python 3.7
+Just run the tests using python 3.8
 
 ```
 $ cd <to Cogent3>
-$ tox -e py37
+$ tox -e py38
 ```
 
 OR, directly using `pytest`
@@ -19,7 +19,7 @@ $ pytest
 Because of dependencies on the `tests/data` directory, you can only run individual unittests from within `tests`. For example,
 
 ```
-$ cd <to PyCogent3/tests>
+$ cd <to Cogent3/tests>
 $ pytest test_util
 ```
 
