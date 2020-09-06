@@ -21,3 +21,7 @@ Don't be afraid to ask for detailed guidance for your first contribution! We wan
 ## When the test suite passes on your machine...
 
 Make a pull request. This will trigger the test suite on all OSes and for the supported versions of Python.
+
+Your contribution will be reviewed and we may ask for some changes before accepting it. It's rare for a contribution to be accepted without some edits. This is a constructive process and we hope you will find our remarks useful.
+
+Thanks for participating.
