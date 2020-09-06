@@ -16,15 +16,13 @@ We will update these instructions for our new home on GitHub soon!
 
 [[Useful mercurial commands]]
 
-[[Installing PyCogent3 for development]]
+[[Installing Cogent3 for development]]
 
-[[Running the PyCogent test suite]]
+[[Running the Cogent test suite]]
 
 [[Writing documentation]]
 
 [[Cautionary notes for development]]
-
-[[Connecting to Azure]]
 
 # Sample data
 
@@ -32,8 +30,8 @@ The directory `tests/data` contains a number of sample files that are useful for
 
 ```python
 >>> from cogent3 import LoadSeqs, LoadTree
->>> aln = LoadSeqs('<path/to/PyCogent3Apps>/tests/data/brca1.fasta', moltype='dna')
->>> tree = LoadTree('<path/to/PyCogent3Apps>/tests/data/murphy.tree')
+>>> aln = LoadSeqs('<path/to/Cogent3>/tests/data/brca1.fasta', moltype='dna')
+>>> tree = LoadTree('<path/to/Cogent3>/tests/data/murphy.tree')
 ```
 
 # Style for docstrings
