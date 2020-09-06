@@ -10,6 +10,8 @@
 
 # Contributing!
 
+[[How to Contribute Code]]
+
 [[How to Write Documentation]]
 
 # Useful references
