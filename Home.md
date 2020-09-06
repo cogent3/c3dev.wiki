@@ -2,11 +2,11 @@
 
 [[Code of Conduct]]
 
-# OUT-OF-DATE
+# Getting Setup to Contribute
 
-Much of what follows is the content migrated from bitbucket, where we were using mercurial for version control.
+[[Installing Cogent3 for development]]
 
-We will update these instructions for our new home on GitHub soon!
+[[Running the Cogent test suite]]
 
 # Useful references
 
@@ -15,10 +15,6 @@ We will update these instructions for our new home on GitHub soon!
 [[Configuring Mercurial]]
 
 [[Useful mercurial commands]]
-
-[[Installing Cogent3 for development]]
-
-[[Running the Cogent test suite]]
 
 [[Writing documentation]]
 
