@@ -12,7 +12,7 @@ All such fixes are pushed to the `develop` branch, but if you stick with default
 
 - Raise any questions regarding clarity on the reported issue.
 - Write tests that expose bugs, or, if addressing a bug-report, putting a minimum working example in the corresponding test module.
-- Adhere to the [[Coding Style]] guidelines and to run `black` and `isort` before committing.
+- Adhere to the [[Coding Style]] guidelines and run `black` and `isort` before committing.
 
 Note: all tests live under `Cogent3/tests` with test directory structure and test module names largely mirroring those under Cogent3/src/cogent3`.
 
