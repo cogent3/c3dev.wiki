@@ -38,6 +38,8 @@ def being_discontinued():   # pragma: no cover
 
 Leave the existing tests in place.
 
+Change all cogent3 uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
+
 Then you are done! Commit the changes and make the pull request.
 
 ## If deprecating an argument
