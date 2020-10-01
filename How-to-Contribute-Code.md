@@ -18,6 +18,10 @@ Note: all tests live under `Cogent3/tests` with test directory structure and tes
 
 Don't be afraid to ask for detailed guidance for your first contribution! We want you to have a good experience so you will keep helping 😁!
 
+### Special case – deprecating code
+
+If there's an issue indicating some code needs to be deprecated, read the detailed instructions for [[Deprecating Code]].
+
 ## When the test suite passes on your machine...
 
 Make a pull request. This will trigger the test suite on all OSes and for the supported versions of Python.
