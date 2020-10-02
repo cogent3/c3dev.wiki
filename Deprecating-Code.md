@@ -78,3 +78,9 @@ to
 from unittest import TestCase, main
 ```
 run the tests for the specific file and work on each failing method at a time.
+
+### `unit_test.TestCase` method replacements
+
+- assertContains(container, element) replace with assertIn(element, container).
+- assertNotContains(container, element) with assertNotIn(element, container)
+- assertEqualItems() with assertCountEqual()
