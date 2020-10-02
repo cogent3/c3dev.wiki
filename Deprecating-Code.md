@@ -62,3 +62,9 @@ Then you are done! Commit the changes and make the pull request.
     - Replace internals with a call to the new location
 
 Then you are done! Commit the changes and make the pull request.
+
+# Special case of deprecating `cogent3.util.unit_test`
+
+Prior to 2007, the sophistication of testing frameworks for numerical calculations was limited. So we wrote our own. This is no longer the situation, so we need to replace usage of our own framework. The major issues we need to deal with are numerical precision and the special case of comparing numpy arrays.
+
+We can handle comparisons involving numpy using the functions available under `numpy.testing`. For instance, `assert_allclose()`.
