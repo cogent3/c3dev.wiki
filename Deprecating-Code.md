@@ -84,3 +84,5 @@ run the tests for the specific file and work on each failing method at a time.
 - assertContains(container, element) replace with assertIn(element, container).
 - assertNotContains(container, element) with assertNotIn(element, container)
 - assertEqualItems() with assertCountEqual()
+- assertEqual() with numpy.testing.assert_equal()
+- self.assertLessThan() with self.assertLess()
