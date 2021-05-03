@@ -26,6 +26,10 @@ $ make html
 - Make a pull request
 - Receive the communities never-ending gratitude!
 
+## The Documentation Format
+
+We use the [Sphinx](https://www.sphinx-doc.org) documentation generator and write our documentation in [restructured text format](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html).
+
 ## The major documentation sections
 
 ### The cookbook
@@ -63,3 +67,7 @@ Documentation in this section is in `Cogent3/doc/app`. This is an experimental i
 ### The tutorials
 
 Documentation in this section is in `Cogent3/doc/examples`. These are longer descriptions with step-by-step instructions. Here's an [example](https://cogent3.org/doc/examples/relative_rate.html).
+
+### The API
+
+Documentation in this section is in `Cogent3/doc/api`. To add docs for a data type not currently represented, add a new directory under `Cogent3/doc/api`. A top-level `.rst` file matching that data type name should be included and referenced in `Cogent3/doc/api/index.rst`. Look at `Cogent3/doc/api/moltype` for an example.
