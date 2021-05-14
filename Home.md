@@ -29,9 +29,9 @@
 The directory `tests/data` contains a number of sample files that are useful for demonstration purposes.
 
 ```python
->>> from cogent3 import LoadSeqs, LoadTree
->>> aln = LoadSeqs('<path/to/Cogent3>/tests/data/brca1.fasta', moltype='dna')
->>> tree = LoadTree('<path/to/Cogent3>/tests/data/murphy.tree')
+>>> from cogent3 import load_aligned_seqs, load_tree
+>>> aln = load_aligned_seqs('<path/to/Cogent3>/tests/data/brca1.fasta', moltype='dna')
+>>> tree = load_tree('<path/to/Cogent3>/tests/data/murphy.tree')
 ```
 
 # Style for docstrings
