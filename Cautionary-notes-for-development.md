@@ -1,4 +1,3 @@
 - Before doing your pull request, make sure your fork is up-to-date with the parent repo
 - Never use the operating system `mv` command to rename a file. Always use version control to do it.
 - use `numpy.testing` functions for numerical assessment
-- don't use the `cogent3.util.unit_test` framework anymore, we are migrating slowly to `numpy.testing`, `unittest` and `pytest`
