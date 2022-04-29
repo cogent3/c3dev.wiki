@@ -1,5 +1,10 @@
 ## From within the project root
 
+See what tests are available
+
+```
+$ nox --list
+```
 Just run the tests using python 3.10
 
 ```
