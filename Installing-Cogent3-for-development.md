@@ -71,7 +71,7 @@ Installed in this environment are several command line tools:
 The following should pass!
 
 ```bash
-$ tox -e py38
+$ nox
 ```
 
 ### Configuring your repo with pre-commit hooks
