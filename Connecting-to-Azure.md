@@ -1,1 +1,0 @@
-See this url: https://auth0.com/docs/connections/social/bitbucket
