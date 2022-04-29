@@ -1,10 +1,10 @@
 ## From within the project root
 
-Just run the tests using python 3.8
+Just run the tests using python 3.10
 
 ```
 $ cd <to Cogent3>
-$ tox -e py38
+$ nox -s test-3.10
 ```
 
 OR, directly using `pytest`
