@@ -1,13 +1,8 @@
-## Why we use conda
+## With conda
 
 If you use the conda approach we describe below, you can take advantage of tools we provide that will automate configuration of a  developer environment. This means, contributing to Cogent3 can be done without interfering any of your other work.
 
-It is possible to contribute without installing miniconda. The major steps that are conda solves are:
-
-- installation of the plotly-orca package for generating image files, used for producing the documentation
-- installation of MPI for doing multi-CPU work
-
-These can, of course, be solved by other means.
+It is possible to contribute without installing miniconda. The major step that conda solves is installation of MPI for doing multi-CPU work. (This can, of course, be solved by other means.)
 
 ## Clone the `c3dev` developer repository to your machine
 
@@ -71,7 +66,7 @@ Installed in this environment are several command line tools:
 The following should pass!
 
 ```bash
-$ nox
+$ nox -s test-3.8
 ```
 
 ### Configuring your repo with pre-commit hooks
@@ -86,15 +81,6 @@ $ c3dev_config <path to c3dev root dir> <path to Cogent3 root dir> --skip_jupyte
 
 ```bash
 $ c3dev_config <path to c3dev root dir> <path to Cogent3 root dir> --skip_vc
-```
-
-## To run JupyterLab
-
-The `jlab_start` command is installed by `c3dev`. It is a wrapper around `jupyter lab`, redirecting `stderr` and `stdout` to `null`.
-
-```
-$ sac c3dev
-$ jlab_start  # should open a browser window for you
 ```
 
 ## Deleting the conda environment
