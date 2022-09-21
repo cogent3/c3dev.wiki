@@ -18,10 +18,6 @@
 
 [[Coding Style]]
 
-[[Configuring Mercurial]]
-
-[[Useful mercurial commands]]
-
 [[Cautionary notes for development]]
 
 # Sample data
