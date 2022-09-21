@@ -124,11 +124,9 @@ How should I write comments?
 How should I format my code?
 ----------------------------
 
-- *Use 4 spaces for indentation.* Do not use tabs (set your editor to convert tabs to spaces). The behaviour of tabs is not predictable across platforms, and will cause syntax errors. If we all use the same indentation, collaboration is much easier.
+We use `black <https://pypi.org/project/black/>`_ for code formatting and `isort <https://pypi.org/project/isort/>`_ for organising imports.
 
-- *Lines should not be longer than 79 characters.* Long lines are inconvenient in some editors. Use \\ for line continuation. Note that there cannot be whitespace after the \\.
-
-- *Blank lines should be used to highlight class and method definitions.* Separate class definitions by two blank lines. Separate methods by one blank line.
+These tools should be run on the code before you make any changes! If you have the correct version of those tools then there should be no changes. If there are extensive changes, please revert them and update your install to the versions specified in ``pyproject.toml``.
 
 How should I test my code ?
 ---------------------------
