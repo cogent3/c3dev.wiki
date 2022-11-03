@@ -15,6 +15,17 @@ $ cd <path to >/Cogent3/doc
 $ make html
 ```
 
+## Test code in Cogent3 docs
+
+Before you make any changes, just check the docs are valid. You can do this by
+
+```bash
+$ cd <path to >/Cogent3/
+$ nox -s testdocs-31.0
+```
+This will exercises all the code in docs in parallel for Python 3.10.
+
+
 ## Contributing to the documentation
 
 - Find a GitHub [documentation issue](https://github.com/cogent3/cogent3/labels/documentation). Post a comment you will be tackling it.
