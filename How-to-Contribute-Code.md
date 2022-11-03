@@ -2,7 +2,7 @@
 
 For a first time contributor, we prefer you pick an issue labelled as a good first issue. [GitHub makes this easy for you to find](https://github.com/cogent3/cogent3/contribute).
 
-Once you've picked the issue, comment on it letting us know you'd like to tackle it.
+Once you've picked the issue, comment on it letting us know you'd like to tackle it. This will let everyone know this issue is being addressed.
 
 ## Install Cogent3
 
