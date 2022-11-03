@@ -2,6 +2,8 @@
 
 For a first time contributor, we prefer you pick an issue labelled as a good first issue. [GitHub makes this easy for you to find](https://github.com/cogent3/cogent3/contribute).
 
+Once you've picked the issue, comment on it letting us know you'd like to tackle it.
+
 ## Install Cogent3
 
 This means forking. See the wiki page on [[Installing Cogent3 for development]] for more details.
