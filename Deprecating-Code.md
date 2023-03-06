@@ -60,5 +60,6 @@ Then you are done! Commit the changes and make the pull request.
     - Add the "skip coverage" markup to the definition line
     - Insert the `deprecated()` call in old function / method
     - Replace internals with a call to the new location
-
+- Check the documentation (under `doc/`) for usage and update to new name
+    - run `nox -s testdocs-<python version>`
 Then you are done! Commit the changes and make the pull request.
