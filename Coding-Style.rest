@@ -144,6 +144,8 @@ Run the test suite when you change `anything`. Even if a change seems trivial, i
 Some ``unittest`` pointers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+**NOTE** we are moving towards pytest throughout cogent3, these tips are for PyCogent, which included its own testing framework.
+
 - *Use the* ``unittest`` *framework with tests in a separate file for each module.* Name the test file ``test_module_name.py``. Keeping the tests separate from the code reduces the temptation to change the tests when the code doesn't work, and makes it easy to verify that a completely new implementation presents the same interface (behaves the same) as the old.
 
 - *Use* ``evo.unit_test`` *if you are doing anything with floating point numbers or permutations* (use ``assertFloatEqual``). Do *not* try to compare floating point numbers using ``assertEqual`` if you value your sanity. ``assertFloatEqualAbs`` and ``assertFloatEqualRel`` can specifically test for absolute and relative differences if the default behavior is not giving you what you want. Similarly, ``assertEqualItems``, ``assertSameItems``, etc. can be useful when testing permutations.
