@@ -90,3 +90,31 @@ $ c3dev_config <path to c3dev root dir> <path to Cogent3 root dir> --skip_vc
 ```
 $ conda env remove -n c38dev
 ```
+
+
+## Configuring listing on commit locally
+
+Create the following bash script in your .git/hooks folder and call it pre-commit.
+
+```bash
+#!/bin/sh
+
+conda activate c38dev
+black .
+isort .
+
+echo "Black and isort ran successfully"
+exit 0
+```
+
+make it executable (on linux/MacOs. `chmod +x pre-commit.`)
+
+Now the next time you check in code, it will be linted using the versions of black and isort that are configured in your environment.  
+
+When you try to commit your next change, Git will trigger the pre-commit hook script.
+
+The script will activate the specified Conda environment ("c38dev" in this case).
+The "black" code formatter will analyse the modified files and automatically format the code according to the defined formatting rules. If any changes are needed, "black" will modify the files in place.
+The "isort" import sorter will analyse the modified Python files and reorder import statements according to the specified import style rules. If any changes are needed, "isort" will modify the files in place.
+If any changes are made to the code, the modified files will be updated in the commit with the formatted and sorted code.
+Finally, the commit will proceed with the modified files.
