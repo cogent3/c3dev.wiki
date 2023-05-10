@@ -92,7 +92,7 @@ $ conda env remove -n c38dev
 ```
 
 
-## Configuring listing on commit locally
+## Configuring automated black and isort linting on local commits
 
 Create the following bash script in your .git/hooks folder and call it pre-commit.
 
