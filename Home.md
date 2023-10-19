@@ -1,55 +1,11 @@
-# Project Overview
+# Contributing to Cogent3  
 
-[[Code of Conduct]]
+If you are a first-time contributor, please read the [[Code of Conduct]]. We value the
+open and inclusive nature of our community and want to ensure our positive community
+culture remains as we grow!  
 
-# Getting Setup to Contribute
-
-[[Installing Cogent3 for development]]
-
-[[Running the Cogent test suite]]
-
-# Contributing!
-
-[[How to Contribute Code]]
-
-[[How to Write Documentation]]
-
-# Useful references
-
-[[Coding Style]]
-
-[[Cautionary notes for development]]
-
-# Sample data
-
-The directory `tests/data` contains a number of sample files that are useful for demonstration purposes.
-
-```python
->>> from cogent3 import load_aligned_seqs, load_tree
->>> aln = load_aligned_seqs('<path/to/Cogent3>/tests/data/brca1.fasta', moltype='dna')
->>> tree = load_tree('<path/to/Cogent3>/tests/data/murphy.tree')
-```
-
-# Style for docstrings
-
-See [the numpy guidelines](https://numpydoc.readthedocs.io/en/latest/format.html)
-
-# Style for commit messages
-
-Commit message formatting follows that of [numpy](http://docs.scipy.org/doc/numpy/dev/gitwash/development_workflow.html). Replicated below for convenience.
-
-| Commit Prefix |                                                 For |
-|---------------|-----------------------------------------------------|
-|          API: |                        an (incompatible) API change |
-|        BENCH: |                      changes to the benchmark suite |
-|          BLD: |                    change related to making a build |
-|          BUG: |                                             bug fix |
-|          DEP: |  deprecate something, or remove a deprecated object |
-|          DEV: |                         development tool or utility |
-|          DOC: |                                       documentation |
-|          ENH: |                                         enhancement |
-|        MAINT: |       maintenance commit (refactoring, typos, etc.) |
-|          REV: |                            revert an earlier commit |
-|          STY: |                        style fix (whitespace, PEP8) |
-|          TST: |                   addition or modification of tests |
-|          REL: |                          related to a release       |
+- [[Setting up and using your development enviroment]]  
+- [[Running the Cogent test suite]]  
+- [[How to Contribute Code]]  
+- [[How to Write Documentation]]  
+- [[References]]  
