@@ -1,44 +1,62 @@
-# Setting up and using your development environment  
+This guide will show you how to prepare your local environment for cogent3
+development, including how to retrieve a local copy of the cogent3 codebase and
+installing the neccessary tools and dependencies.  
 
-_TODO:_ This guide shows you to ...
-
-## Get a local copy of the code  
+## How to get a local copy of the code  
 
 We recommend
 [setting up ssh keys access on GitHub](https://devconnected.com/how-to-setup-ssh-keys-on-github/)
-for the project and upload it. It makes communicating with the repo much easier!
+for the project and uploading it. It makes communicating with the repo much
+easier!
 
 On GitHub, fork the [`cogent3`](https://github.com/cogent3/cogent3) repository.
 Then, get local copies of the forked `cogent3` repo and the original `c3dev`
 repo by cloning (via ssh):  
 
 ```bash
-git clone git@github.com:<Your GitHub User Name>/cogent3.git cogent3
+git clone git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git cogent3
 git clone git@github.com:cogent3/c3dev.git c3dev
 ```  
 
-## Python version and flit  
+To be able to sync your local changes with the original repository, specify
+a new remote `upstream` repository:  
+
+```bash
+cd cogent3/
+git remote add upstream https://github.com/cogent3/cogent3.git
+```  
+
+Verify the new `upstream` repository was added successfully:  
+
+```bash
+$ git remote -v
+
+> origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (fetch)
+> origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (push)
+> upstream  https://github.com/cogent3/cogent3.git (fetch)
+> upstream  https://github.com/cogent3/cogent3.git (push)
+```  
+
+## How to install a python version and development tools  
 
 _TODO:_ Instructions how to make a "blank" conda env for the correct python
 version.  
 
-Flit:  
+Install cogent3 in "develop mode" with all the necessary dependencies:  
 ```bash
-cd cogent3/
 pip install -e .
 flit install --deps all -s --python `which python`
 ```
 
-## Testing the cogent3 installation  
+## Testing the cogent3 development installation  
 
-To test that cogent3 was installed correctly, first install `nox`:  
+To verify that `cogent3` has been installed correctly, run the test-suite for
+the python version specified in your conda install:  
 ```bash
-pip install --user --upgrade nox
+$ nox -s test-<PYTHON_VERSION> # e.g. 3.10
+> nox > * test-<PYTHON_VERSION>: success
 ```  
 
-Navigate to the `cogent3` directory and run a test with your version of python3
-```bash
-$ nox -s test-<python version>
-```
-
 ## docker  
+
+_TODO_
