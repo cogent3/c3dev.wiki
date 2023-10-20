@@ -7,9 +7,10 @@ installing the neccessary tools and dependencies.
 We recommend
 [setting up ssh keys access on GitHub](https://devconnected.com/how-to-setup-ssh-keys-on-github/)
 for the project and uploading it. It makes communicating with the repo much
-easier!
+easier!  
 
-On GitHub, fork the [`cogent3`](https://github.com/cogent3/cogent3) repository.
+On GitHub, fork the [`cogent3`](https://github.com/cogent3/cogent3) repository.  
+
 Then, get local copies of the forked `cogent3` repo and the original `c3dev`
 repo by cloning (via ssh):  
 
@@ -26,15 +27,14 @@ cd cogent3/
 git remote add upstream https://github.com/cogent3/cogent3.git
 ```  
 
-Verify the new `upstream` repository was added successfully:  
+Verify the new `upstream` repository was added successfully with `git remote -v
+`:  
 
 ```bash
-$ git remote -v
-
-> origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (fetch)
-> origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (push)
-> upstream  https://github.com/cogent3/cogent3.git (fetch)
-> upstream  https://github.com/cogent3/cogent3.git (push)
+origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (fetch)
+origin    git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git (push)
+upstream  https://github.com/cogent3/cogent3.git (fetch)
+upstream  https://github.com/cogent3/cogent3.git (push)
 ```  
 
 ## How to install a python version and development tools  
@@ -60,3 +60,5 @@ $ nox -s test-<PYTHON_VERSION> # e.g. 3.10
 ## docker  
 
 _TODO_
+
+You are now ready to [[contribute code|How to Contribute]]! 
