@@ -8,7 +8,7 @@ version control to do it.
 
 - use `numpy.testing` functions for numerical assessment  
 
-## Coding guildines  
+## Coding guidelines  
 
 As project size increases, consistency increases in importance. Unit testing
 and a consistent style are critical to having trusted code to integrate. Also,

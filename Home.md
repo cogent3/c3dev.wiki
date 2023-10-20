@@ -4,7 +4,7 @@ If you are a first-time contributor, please read the [[Code of Conduct]]. We val
 open and inclusive nature of our community and want to ensure our positive community
 culture remains as we grow!  
 
-- [[Setting up and using your development enviroment]]  
+- [[Setting up and using your development environment]]  
 - [[Running the Cogent test suite]]  
 - [[How to Contribute Code]]  
 - [[How to Write Documentation]]  
