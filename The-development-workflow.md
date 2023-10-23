@@ -1,3 +1,12 @@
+## Overview  
+
+1. Fork and clone cogent3  
+2. Create a new `feature` branch  
+3. Make changes  
+4. Run test suite  
+5. Commit changes  
+6. 
+
 On your forked `cogent3` repo start a new `feature` branch:  
 ```bash
 git checkout -b feature
