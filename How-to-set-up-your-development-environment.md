@@ -1,10 +1,6 @@
 This guide will show you how to prepare your local environment for cogent3
 development, including how to retrieve a local copy of the cogent3 codebase and
-installing the neccessary tools and dependencies. Before beginning, you will
-need to have installed
-[git](https://git-scm.com/downloads), 
-[conda](https://docs.conda.io/projects/miniconda/en/latest/), and
-[pip](https://pip.pypa.io/en/stable/installation/).  
+installing the neccessary tools and dependencies.  
 
 ## How to get a local copy of the code  
 
@@ -70,10 +66,7 @@ output should look like:
 nox > Session test-3.11 was successful
 ```  
 
-## docker  
+## Using docker  
 
-_TODO_
-
----
-
+See [Developing cogent3 in a docker container](https://github.com/cogent3/c3dev/tree/develop/docker).  
 
