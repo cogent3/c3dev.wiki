@@ -118,48 +118,12 @@ _TODO:_ Refer to the numpy way of commenting
 outdated docstrings can waste a lot of time. "Correct examples are priceless,
 but incorrect examples are worse than worthless." [Jim Fulton](https://svn.python.org/www/branches/rest2web/pydotorg/pycon/dc2004/papers/4/PyCon2004DocTestUnit.pdf)  
 
-### Code formatting  
-
-We use `black <https://pypi.org/project/black/>`_ for code formatting
- and `isort <https://pypi.org/project/isort/>`_ for organising import
-s.
-
-These tools should be run on the code before you make any changes! If
- you have the correct version of those tools then there should be no 
-changes. If there are extensive changes, please revert them and updat
-e your install to the versions specified in `pyproject.toml`.
-
 ### Docstrings  
 
 See the [numpy guidelines](https://numpydoc.readthedocs.io/en/latest/format.html)  
 
 ### Testing  
 _TODO:_ Update to `pytest`.
-
-
-
-### Commit messages and pull request titles   
-
-All commit messages and pull request titles must start with a captialised
-acronym according to to the [numpy development workflow](https://numpy.org/doc/stable/dev/development_workflow.html#writing-the-commit-message).
-
-The acronyms to prefix the message and title are:  
-
-| Prefix |                                                 For |
-|--------|-----------------------------------------------------|
-|   API: |                        an (incompatible) API change |
-| BENCH: |                      changes to the benchmark suite |
-|   BLD: |                    change related to making a build |
-|   BUG: |                                             bug fix |
-|   DEP: |  deprecate something, or remove a deprecated object |
-|   DEV: |                         development tool or utility |
-|   DOC: |                                       documentation |
-|   ENH: |                                         enhancement |
-| MAINT: |       maintenance commit (refactoring, typos, etc.) |
-|   REV: |                            revert an earlier commit |
-|   STY: |                        style fix (whitespace, PEP8) |
-|   TST: |                   addition or modification of tests |
-|   REL: |                          related to a release       |
 
 ## Sample data  
 

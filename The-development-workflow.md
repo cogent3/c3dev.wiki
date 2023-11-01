@@ -32,18 +32,19 @@ Check that you are on the correct branch with `git branch`:
 
 ## Hack away!  
 
-When working on the issue, refer to the instructions outlined in the original
-issue post.  
+When working on the issue, refer to the specific instructions outlined in the
+original issue post.  
 
 Importantly, please raise any questions regarding clarity by commenting on the
 issue. Don't be afraid to ask for detailed guidance for your first
-contribution - we want you to have a good experence so you will keep helping!😁  
+contribution - we want you to have a good experence so you will keep helping! 😁
 
 Here are some instructions to address specific types of issues:  
 - [[Writing documentation]]  
 - [[Deprecating code]]  
 
-## Testing the code  
+## Guidelines for development  
+Things to do regularly on the local machine [[Running the Cogent test suite]]
 
 ## Writing the commit message  
 
@@ -72,23 +73,6 @@ start with a capitalised acronym according to the numpy style guide.
 
 For more information and examples, see:
 - [Writing NumPy commit messages](https://numpy.org/doc/stable/dev/development_workflow.html#writing-the-commit-message)  
-
-## Code formatting (pre-commit)  
-
-cogent3 uses [black](https://pypi.org/project/black/) for code formatting and
-[isort](https://pypi.org/project/isort/) for organising imports.  
-
-These tools should be run after making changes to the code, and before you
-are ready to commit.  
-
-```bash
-cd cogent3/
-black .
-isort .
-```  
-
-## Syncing  
-
 
 ## Submitting a PR  
 
