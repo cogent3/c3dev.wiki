@@ -1,0 +1,16 @@
+# Navigation
+
+## Getting started
+- [[Code of conduct]]
+- [[How to set up your development environment]]
+- [[The development workflow]]
+- [[Development practices for cogent3]]
+
+## Types of issues
+- [[Deprecating code]]
+- [[Adding a new feature]]
+- [[Writing documentation]]
+
+## Coding guidelines
+- [[Coding style]]
+- [[Testing code]]
