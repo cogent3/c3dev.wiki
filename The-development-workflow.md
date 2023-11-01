@@ -7,8 +7,7 @@ This how-to guide will go through the contribution process, covering how to
 select an issue to tackle, through to submitting your contributions for review.
 
 You should have already
-[[set up your development environment|How to set up your development
-environment]].  
+[[set up your development environment|How to set up your development environment]].  
 
 ## Select an issue to work on  
 
@@ -86,12 +85,13 @@ For more information and examples, see:
 
 ## Submitting a PR  
 
-_TODO: Add links to the below_  
-
 Before submitting a pull request (PR), please ensure the following:
 - The test suite passes locally
 - The code is formatted by the linters
-- [The fork is up-to-date with the parent repo]()
+- The fork is up-to-date with the parent repo  
+
+Instructions for all three requirements are described in
+[[Development practices for cogent3]].  
 
 ## The review process  
 Your contribution will be reviewed by a member of the core dev team, and we may

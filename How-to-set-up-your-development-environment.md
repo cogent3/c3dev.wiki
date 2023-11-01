@@ -70,3 +70,5 @@ nox > Session test-3.11 was successful
 
 See [Developing cogent3 in a docker container](https://github.com/cogent3/c3dev/tree/develop/docker).  
 
+Once your development environment is set up, you are ready to move on to
+[[The development workflow]]!

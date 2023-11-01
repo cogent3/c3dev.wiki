@@ -5,9 +5,9 @@ triggered for each submitted PR and all workflows must pass before the changes
 are incorporated in the main repo.  
 
 However, we recommend you **conduct these checks regularly (locally) as you
-develop.**
+develop.**  
 
-**Table of contents**  
+Table of contents:  
 - [How to run unit tests](#how-to-run-unit-tests)
 - [Formatting code](#formatting-code)
 - [Keeping your feature branch updated](#keeping-your-feature-branch-updated)
@@ -115,7 +115,9 @@ isort .
 
 ## Keeping your feature branch updated  
 
-You should aim to keep your fork up-to-date with the `cogent3/develop` branch.  
+You should aim to keep your fork up-to-date with the `cogent3/develop` branch
+as you develop. You should also ensure that your fork is up-to-date before
+submitting a PR.  
 
 **Note:** Ensure that you have
 [configured the upstream branch](https://github.com/cogent3/c3dev/wiki/How-to-set-up-your-development-environment#how-to-get-a-local-copy-of-the-code).  
@@ -126,6 +128,6 @@ $ git checkout feature/issue-<ISSUE_NUMBER>
 $ git rebase upstream/develop
 ```
 
-**References**  
+References:  
 - [Rebasing on main (NumPy)](https://numpy.org/doc/stable/dev/development_workflow.html#rebasing-on-main)
 - [#42 Recommended way of updating forked origin with remote](https://github.com/cogent3/c3dev/issues/42#issuecomment-1769809207)
