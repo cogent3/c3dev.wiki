@@ -1,18 +1,8 @@
-# References  
-
-## Cautionary notes for development  
-- Never use the operating system `mv` command to rename a file. Always use
-version control to do it.  
-
-- use `numpy.testing` functions for numerical assessment  
-
-## Coding guidelines  
-
 As project size increases, consistency increases in importance. Unit testing
 and a consistent style are critical to having trusted code to integrate. Also,
 guesses about names and interfaces will be correct more often.  
 
-### Naming variables  
+## Naming variables  
 
 We aim to adhere, to a large extent, to [PEP8](https://peps.python.org/pep-0008/).  
 

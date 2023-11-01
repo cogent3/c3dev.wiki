@@ -2,8 +2,17 @@ If you are a first-time contributor, please read the [[Code of conduct]].
 We value the open and inclusive nature of our community and want to ensure
 that the positive culture remains as we grow!  
 
+## Getting started  
 - [[Code of conduct]]
-- [[How to set up your development environment]]  
-- [[The development workflow]]  
-- [[Development practices for cogent3]]  
-- [[References]]  
+- [[How to set up your development environment]]
+- [[The development workflow]]
+- [[Development practices for cogent3]]
+
+## Types of issues  
+- [[Deprecating code]]
+- [[Adding a new feature]]
+- [[Writing documentation]]
+
+## Coding guidelines
+- [[Coding style]]
+- [[Testing code]]

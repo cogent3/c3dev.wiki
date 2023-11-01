@@ -45,8 +45,10 @@ Importantly, please raise any questions regarding clarity by commenting on the
 issue. Don't be afraid to ask for detailed guidance for your first
 contribution - we want you to have a good experence so you will keep helping! 😁
 
-Here are some instructions to address specific types of issues:  
+Here are some instructions and considerations when addressing specific types of
+issues:  
 - [[Deprecating code]]  
+- [[Adding a new feature]]  
 - [[Writing documentation]]  
 
 ## Adhering to development practices  

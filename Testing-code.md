@@ -1,12 +1,10 @@
-Coding guidelines (old)
-=======================
-TODO: Update to ``pytest``
 
+TODO: Update to `pytest`
+TODO: update to refer to more recent discussions on testing in python
 
-How should I test my code ?
----------------------------
+- use `numpy.testing` functions for numerical assessment
 
-.. TODO update to refer to more recent discussions on testing in python
+## How should I test my code?  
 
 Tests are an opportunity to invent the interface(s) you want. Write the test for a method before you write the method: often, this helps you figure out what you would want to call it and what parameters it should take. It's OK to write the tests a few methods at a time, and to change them as your ideas about the interface change. However, you shouldn't change them once you've told other people what the interface is.
 
@@ -16,8 +14,7 @@ Never treat prototypes as production code. It's fine to write prototype code wit
 
 Run the test suite when you change `anything`. Even if a change seems trivial, it will only take a couple of seconds to run the tests and then you'll be sure. This can eliminate long and frustrating debugging sessions where the change turned out to have been made long ago, but didn't seem significant at the time.
 
-Some ``unittest`` pointers
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+## Some `unittest` pointers
 
 **NOTE** we are moving towards pytest throughout cogent3, these tips are for PyCogent, which included its own testing framework.
 
