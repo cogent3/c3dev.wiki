@@ -1,3 +1,8 @@
+Adopting a structured development workflow ensures that contributions are
+consistent with existing `cogent3` code and standards. It also streamlines
+the review process, allowing us to incorporate your valuable contributions
+faster!
+
 This how-to guide will go through the contribution process, covering how to
 select an issue to tackle, through to submitting your contributions for review.
 
@@ -21,11 +26,13 @@ per branch.
 On your forked `cogent3` repo create a new `feature` branch and include the
 issue number:  
 ```bash
-git checkout -b feature/issue-<ISSUE_NUMBER>
+$ git checkout -b feature/issue-<ISSUE_NUMBER>
 ```  
 
-Check that you are on the correct branch with `git branch`:
+Check that you are on the correct branch:
 ```bash
+$ git branch
+
   develop
 * feature/issue-<ISSUE_NUMBER>
 ```
@@ -40,11 +47,14 @@ issue. Don't be afraid to ask for detailed guidance for your first
 contribution - we want you to have a good experence so you will keep helping! 😁
 
 Here are some instructions to address specific types of issues:  
-- [[Writing documentation]]  
 - [[Deprecating code]]  
+- [[Writing documentation]]  
 
-## Guidelines for development  
-Things to do regularly on the local machine [[Running the Cogent test suite]]
+## Adhering to development practices  
+
+As you work on your contribution, it is essential to regularly follow the
+best practices described in [[Development practices for cogent3]]. This ensures
+your code aligns with `cogent3` standards.  
 
 ## Writing the commit message  
 
@@ -76,23 +86,17 @@ For more information and examples, see:
 
 ## Submitting a PR  
 
-- Before doing your pull request, make sure your fork is up-to-date wi
-th the parent repo  
+_TODO: Add links to the below_  
 
-When the test suite passes on your machine, push to your fork.  
-Make a pull request. This will trigger the test suite on all OSes
- and for the supported versions of Python.  
+Before submitting a pull request (PR), please ensure the following:
+- The test suite passes locally
+- The code is formatted by the linters
+- [The fork is up-to-date with the parent repo]()
 
-Your contribution will be reviewed and we may ask for some change
-s before accepting it. It's rare for a contribution to be accepte
-d without some edits. This is a constructive process and we hope 
-you will find our remarks useful.  
+## The review process  
+Your contribution will be reviewed by a member of the core dev team, and we may
+ask for some changes before accepting it. It's rare for a contribution to be
+accepted without some edits. This is a constructive process and we hope you will
+find our remarks useful.  
 
-Thanks for participating.  
-
-All such fixes are pushed to the `develop` branch, but if you sti
-ck with defaults when forking etc.. then this will happen automat
-ically.  
-
-Before submitting a pull request, make sure your fork is up-to-date with the
-parent repo.  
+Thanks for participating!  

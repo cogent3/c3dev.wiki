@@ -7,6 +7,11 @@ are incorporated in the main repo.
 However, we recommend you **conduct these checks regularly (locally) as you
 develop.**
 
+**Table of contents**  
+- [How to run unit tests](#how-to-run-unit-tests)
+- [Formatting code](#formatting-code)
+- [Keeping your feature branch updated](#keeping-your-feature-branch-updated)
+
 ## How to run unit tests  
 
 Tests should be run regularly as you develop, particularly with the test module
@@ -19,8 +24,8 @@ When developing, you may only want to run the test modules, for example,
 relevant to the function you are modifying:  
 
 ```bash
-cd path_to_cogent3/tests
-pytest test_util test_phylo.py test_recalculation.py test_format/
+$ cd path_to_cogent3/tests
+$ pytest test_util test_phylo.py test_recalculation.py test_format/
 ```  
 
 This will run all the test methods within `test_phylo.py`, `test_recalculation.py`
@@ -29,17 +34,17 @@ and the methods within the files in the `test_format/` directory.
 When all unit tests passes, the output should look something like the below,
 where each `.` represents a single test method:  
 ```
-============================= test session starts ==============================
+============ test session starts =============
 [some information about your setup]
 collected 31 items
 
-test_phylo.py ..................                                          [ 58%]
-test_recalculation.py .                                                   [ 61%]
-test_format/test_bedgraph.py ........                                     [ 87%]
-test_format/test_clustal.py ...                                           [ 96%]
-test_format/test_fasta.py .                                               [100%]
+test_phylo.py ..................       [ 58%]
+test_recalculation.py .                [ 61%]
+test_format/test_bedgraph.py ........  [ 87%]
+test_format/test_clustal.py ...        [ 96%]
+test_format/test_fasta.py .            [100%]
 
-============================== 31 passed in 0.37s ==============================
+============= 31 passed in 0.37s =============
 ```  
 
 ### Running a single test method  
@@ -47,7 +52,7 @@ test_format/test_fasta.py .                                               [100%]
 To test one method in a file:  
 
 ```bash
-pytest -k test_union_value_dict
+$ pytest -k test_union_value_dict
 ```
 
 For other useful ways to use `pytest` and control the output, see:  
@@ -108,5 +113,19 @@ black .
 isort .
 ```  
 
-## Syncing  
+## Keeping your feature branch updated  
 
+You should aim to keep your fork up-to-date with the `cogent3/develop` branch.  
+
+**Note:** Ensure that you have
+[configured the upstream branch](https://github.com/cogent3/c3dev/wiki/How-to-set-up-your-development-environment#how-to-get-a-local-copy-of-the-code).  
+
+```bash
+$ git fetch upstream
+$ git checkout feature/issue-<ISSUE_NUMBER>
+$ git rebase upstream/develop
+```
+
+**References**  
+- [Rebasing on main (NumPy)](https://numpy.org/doc/stable/dev/development_workflow.html#rebasing-on-main)
+- [#42 Recommended way of updating forked origin with remote](https://github.com/cogent3/c3dev/issues/42#issuecomment-1769809207)
