@@ -47,8 +47,8 @@ contribution - we want you to have a good experence so you will keep helping! ðŸ
 
 Here are some instructions and considerations when addressing specific types of
 issues:  
-- [[Deprecating code]]  
 - [[Adding a new feature]]  
+- [[Deprecating code]]  
 - [[Writing documentation]]  
 
 ## Adhering to development practices  
