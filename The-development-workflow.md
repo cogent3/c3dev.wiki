@@ -36,6 +36,12 @@ $ git branch
 * feature/issue-<ISSUE_NUMBER>
 ```
 
+## Adhering to development practices  
+
+As you work on your contribution, it is essential to regularly follow the
+best practices described in [[Development practices for cogent3]]. This ensures
+your code aligns with `cogent3` standards. 
+
 ## Hack away!  
 
 When working on the issue, refer to the specific instructions outlined in the
@@ -49,13 +55,7 @@ Here are some instructions and considerations when addressing specific types of
 issues:  
 - [[Adding a new feature]]  
 - [[Deprecating code]]  
-- [[Writing documentation]]  
-
-## Adhering to development practices  
-
-As you work on your contribution, it is essential to regularly follow the
-best practices described in [[Development practices for cogent3]]. This ensures
-your code aligns with `cogent3` standards.  
+- [[Writing documentation]]   
 
 ## Writing the commit message  
 
