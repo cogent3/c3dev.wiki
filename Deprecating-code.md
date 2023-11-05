@@ -1,48 +1,47 @@
-Changing the API in a project that has public users require we don't just change it, but include a notice of the intended change and what the alternate is (if any).
+## Deprecating code  
 
-In the following, I'm assuming you have an account on GitHub and have forked `cogent3`. Find the section below that corresponds to the issue you are addressing and follow these steps. Then read the sections on updating the docs.
+The overview of steps required to deprecate code (i.e. a function or a method)
+include:
+1. Create a replacement function/method  
+2. Mark the old function/method as deprecated  
+3. Redirect old function/method to the new implementation  
+4. Update the internal usage across the codebase  
+5. Update unit tests  
+6. Update documentation  
 
-## Type Of Change
+[Deprecating the cogent3.util.table.tolist()](https://github.com/cogent3/cogent3/pull/1597)
+function will be used as an example for how to deprecate cogent3 code. In this
+example, the `tolist()` function will be deprecated in place of `to_list()` to
+conform to PEP8 standards.  
 
-### Change a function / method signature
+### 1. Creating a replacement function/method  
 
-Inside the function / method, do the following local import.
-
+Begin the deprecation process by adding a new function or method that will
+replace the old one. Copy the contents of `tolist()` into a new method
+`to_list()`:  
 ```python
-from cogent3.util.warning import deprecated
+def tolist(args):
+	...
+	return result
+
+def to_list(args):
+	...
+	return result
 ```
 
-This function has the following signature:
+In some cases, you many need to add the function to a new location.  
 
-- _type: should be one of class, method, function, argument
-- old: the old name
-- new: the new name
-- version: the version by which support for the old name will be discontinued
+### 2. Marking the old function/method as deprecated  
 
-### To remove code completely without replacement
-
-Inside the function / method, do the following local import.
-
+Use the decorator `c3warn.deprecated_callable()` 
 ```python
-from cogent3.util.warning import discontinued
+from cogent3.util import warning as c3warn
+
+@c3warn.deprecated_callable(version="2024.1", reason="PEP8", new="to_list")
+def tolist(args)
 ```
 
-Arguments are the same as above, but there is no new name.
-
-#### Annotate the function / method to skip coverage checks
-
-If the code is to be completely removed, add the following markup to tell coverage to exclude it from measurement.
-
-```python
-def being_discontinued():   # pragma: no cover
-    pass
-```
-
-### If discontinued
-
-Leave the existing tests in place.
-
-Change all `cogent3` uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
+---
 
 ### If deprecating an argument
 
@@ -86,3 +85,47 @@ $ nox -s testdocs-<python version>
 Commit the changes, push to your GitHub clone. From GitHub, make the pull request.
 
 We thank you!!
+## Discontinuing code
+
+---
+
+### Change a function / method signature
+
+Inside the function / method, do the following local import.
+
+```python
+from cogent3.util.warning import deprecated
+```
+
+This function has the following signature:
+
+- _type: should be one of class, method, function, argument
+- old: the old name
+- new: the new name
+- version: the version by which support for the old name will be discontinued
+
+### To remove code completely without replacement
+
+Inside the function / method, do the following local import.
+
+```python
+from cogent3.util.warning import discontinued
+```
+
+Arguments are the same as above, but there is no new name.
+
+#### Annotate the function / method to skip coverage checks
+
+If the code is to be completely removed, add the following markup to tell coverage to exclude it from measurement.
+
+```python
+def being_discontinued():   # pragma: no cover
+    pass
+```
+
+### If discontinued
+
+Leave the existing tests in place.
+
+Change all `cogent3` uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
+
