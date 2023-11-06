@@ -32,20 +32,20 @@ Run the test suite when you change `anything`. Even if a change seems trivial, i
 
 - *Write good docstrings for all your test methods.* When you run the test with the ``-v`` command-line switch for verbose output, the docstring for each test will be printed along with ``...OK`` or ``...FAILED`` on a single line. It is thus important that your docstring is short and descriptive, and makes sense in this context.
 
-    **Good docstrings:** ::
+    **Good docstrings:**
 
         NumberList.var should raise ValueError on empty or 1-item list
         NumberList.var should match values from R if list has >2 items
         NumberList.__init__ should raise error on values that fail float()
         FrequencyDistribution.var should match corresponding NumberList var
 
-    **Bad docstrings:** ::
+    **Bad docstrings:**
 
         var should calculate variance           # lacks class name, not descriptive
         Check initialization of a NumberList    # doesn't say what's expected
         Tests of the NumberList initialization. # ditto
 
-- *Module-level functions should be tested in their own* ``TestCase``\ *, called* ``modulenameTests``. Even if these functions are simple, it's important to check that they work as advertised.
+- *Module-level functions should be tested in their own* `TestCase`\*, called* `modulenameTests`. Even if these functions are simple, it's important to check that they work as advertised.
 
 - *It is much more important to test several small cases that you can check by hand than a single large case that requires a calculator.* Don't trust spreadsheets for numerical calculations -- use R instead!
 
