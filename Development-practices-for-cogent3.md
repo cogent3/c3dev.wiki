@@ -113,6 +113,11 @@ black .
 isort .
 ```  
 
+## Updating the documentation  
+
+After making changes to the code, ensure that the documentation is updated
+with the relevant changes (if required). Documentation is stored under `doc/`.  
+
 ## Keeping your feature branch updated  
 
 You should aim to keep your fork up-to-date with the `cogent3/develop` branch

@@ -1,5 +1,7 @@
 ### Navigation
 
+- [[Home]]
+
 **Getting started**
 - [[Code of conduct]]
 - [[How to set up your development environment]]

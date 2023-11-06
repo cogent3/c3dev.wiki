@@ -1,110 +1,111 @@
-## Deprecating code  
+Changing the API in a project that has public users require we don't just
+change it, but include a notice of the intended change and what the alternate
+is (if any).  
 
-The overview of steps required to deprecate code (i.e. a function or a method)
-include:
-1. Create a replacement function/method  
-2. Mark the old function/method as deprecated  
-3. Redirect old function/method to the new implementation  
-4. Update the internal usage across the codebase  
-5. Update unit tests  
-6. Update documentation  
+- [Deprecating a function or method](#deprecating-a-function-or-method)  
+- [Deprecating an argument](#deprecating-an-argument)  
+- [Discontinuing code](#discontinuing-code)  
+- [Development practices](#development-practices)  
 
-[Deprecating the cogent3.util.table.tolist()](https://github.com/cogent3/cogent3/pull/1597)
-function will be used as an example for how to deprecate cogent3 code. In this
-example, the `tolist()` function will be deprecated in place of `to_list()` to
-conform to PEP8 standards.  
+## Deprecating a function or method  
+
+The overview of steps required to deprecate callable code (i.e. a function or
+a method) include:
+1. Creating a replacement callable  
+2. Marking the old callable as deprecated  
+3. Replacing internal usage across the codebase  
+
+In this how-to guide, we will use an example of deprecating a generic function
+`old()` in place of `new()`.
+
+If there is any ambiguity in what you need to do, please post a question as a
+comment on the issue.
 
 ### 1. Creating a replacement function/method  
 
-Begin the deprecation process by adding a new function or method that will
-replace the old one. Copy the contents of `tolist()` into a new method
-`to_list()`:  
+Begin the deprecation process by adding a new callable that will
+replace the old one. Copy the contents of `old()` into a new function `new()`:  
 ```python
-def tolist(args):
+def new():
 	...
 	return result
 
-def to_list(args):
+def old():
 	...
 	return result
 ```
 
-In some cases, you many need to add the function to a new location.  
+`...` represents the contents of the callable.  
+
+In some cases, you many need to add the callable to a new location.  
 
 ### 2. Marking the old function/method as deprecated  
 
-Use the decorator `c3warn.deprecated_callable()` 
+There are a few things required to deprecate the old callable.  
+
 ```python
 from cogent3.util import warning as c3warn
 
-@c3warn.deprecated_callable(version="2024.1", reason="PEP8", new="to_list")
-def tolist(args)
+def new():
+	...
+	return result
+
+@c3warn.deprecated_callable(version="2024.1", reason="function rename", new="new")
+def old(): # pragma: no cover
+	"""deprecated, use new"""
+	
+	return new()
 ```
 
----
+Decorate `old()` with `c3warn.deprecated_callable()`. This will trigger a
+warning when the deprecated `old()` is used.  
 
-### If deprecating an argument
+Refer to the issue post for the decorator arguments required:  
+- `version` indicates the future release where the callable will be removed.  
+- `reason` indicates the reason for the deprecation.  
+- `new` is the name of the new callable.  
 
-- Add new argument name to function signature
-- Trigger the deprecation warning when that argument is used
+Modify the deprecated callable `old()` so that it calls `new()` when run.
+Delete the contents of `old()` and replace with a comment indicating its
+deprecation. This ensures functionality for existing code and users.  
+
+Lastly, if the code is to be completely removed, add the markup `# pragma: no
+cover` to the definition line. This tells coverage to exclude it from
+measurement.  
+
+### 3. Replacing internal usage across the codebase  
+
+Next, all uses of the deprecated callable `old()` should be replaced with the
+updated one `new()`. This should be completed for all files under:  
+- `src/cogent3/`  
+- `tests/`, and  
+- `docs/`  
+
+We recommend running the test suite and identifying which calls of `old()`
+triggered a deprecation warning. Please see:  
+- [How to run unit tests in cogent3](https://github.com/cogent3/c3dev/wiki/Development-practices-for-cogent3#how-to-run-unit-tests)
+
+You can turn the deprecation warnings into errors, which makes it
+easier to find the exact file and line:  
+
+```bash
+$ pytest relevant_test_modules/ -W error::DeprecationWarning
+```
+
+Run the tests frequently as you amend the code.  
+
+### Deprecating an argument  
+_TODO_  
+
 - Refactor the function / method internals to using the new name
 - Modify the tests to using the new name
 
-### If deprecating a function / method
+### Discontinuing code  
+_TODO_  
 
-- Copy code to new location
-- Modify the tests to using the new name and make sure they all pass
-- In the old function / method
-    - Leave it in place
-    - Add the "skip coverage" markup to the definition line
-    - Insert the `deprecated()` call in old function / method
-    - Replace internals with a call to the new location
+Leave the existing tests in place.
 
-Then you are done with code changes, proceed to the docs!
-
-## Check the documentation
-
-Having made your changes to code, check that you have updated all uses in the documentation (stored under `doc/`). If there's any ambiguity in what you need to do, please post a question as a comment on the Issue.
-
-## Final tests!
-
-Once you've made all edits, use `nox` to run the standard test suite
-
-```
-$ nox -s test-<python version>
-```
-
-and test the code in the docs
-
-```
-$ nox -s testdocs-<python version>
-```
-
-## Finish it!
-
-Commit the changes, push to your GitHub clone. From GitHub, make the pull request.
-
-We thank you!!
-## Discontinuing code
-
----
-
-### Change a function / method signature
-
-Inside the function / method, do the following local import.
-
-```python
-from cogent3.util.warning import deprecated
-```
-
-This function has the following signature:
-
-- _type: should be one of class, method, function, argument
-- old: the old name
-- new: the new name
-- version: the version by which support for the old name will be discontinued
-
-### To remove code completely without replacement
+Change all `cogent3` uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
 
 Inside the function / method, do the following local import.
 
@@ -112,20 +113,22 @@ Inside the function / method, do the following local import.
 from cogent3.util.warning import discontinued
 ```
 
-Arguments are the same as above, but there is no new name.
+_type: should be one of class, method, function, argument
+old: the old name
+new: None for discontinuing  
+version: the version by which support for the old name will be discontinued
 
-#### Annotate the function / method to skip coverage checks
+## Development checklist  
 
-If the code is to be completely removed, add the following markup to tell coverage to exclude it from measurement.
+** TODO NEXT: Add docs, tests - here or dev practices?? **
 
-```python
-def being_discontinued():   # pragma: no cover
-    pass
+Once you have made all edits, use `nox` to run the standard test suite:  
+```bash
+$ nox -s test-<PYTHON_VERSION>
 ```
 
-### If discontinued
+and test the code in the docs:  
 
-Leave the existing tests in place.
-
-Change all `cogent3` uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
-
+```bash
+$ nox -s testdocs-<PYTHON_VERSION>
+```
