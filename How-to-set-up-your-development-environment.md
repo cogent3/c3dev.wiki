@@ -1,6 +1,6 @@
 This guide will show you how to prepare your local environment for cogent3
 development, including how to retrieve a local copy of the cogent3 codebase and
-installing the neccessary tools and dependencies.  
+installing the necessary tools and dependencies.  
 
 ## How to get a local copy of the code  
 
@@ -8,15 +8,18 @@ We recommend
 [setting up ssh keys access on GitHub](https://devconnected.com/how-to-setup-ssh-keys-on-github/)
 for the project and uploading it. It makes communicating with the repo much
 easier!  
+
 On GitHub, fork the [`cogent3`](https://github.com/cogent3/cogent3) repository.  
+
 Then, get a local copy of the forked `cogent3` repo by cloning (via ssh):  
 ```bash
 git clone git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git Cogent3
 ```  
 
-> ![!NOTE]
-> We use `Cogent3` when referring to the root of the repository and `cogent3`
-when referring to the Python package itself, which lives in 
+> **Note**
+>
+> We use `Cogent3` when referring to the (root of the) repository folder and 
+`cogent3` when referring to the Python package itself, which lives in 
 `Cogent3/src/cogent3`. This helps us distinguish the project as a whole and the
 Python codebase.  
 
