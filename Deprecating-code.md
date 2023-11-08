@@ -83,7 +83,7 @@ updated one `new()`. This should be completed for all files under:
 
 We recommend running the test suite and identifying which calls of `old()`
 triggered a deprecation warning. Please see:  
-- [How to run unit tests in cogent3](https://github.com/cogent3/c3dev/wiki/Development-practices-for-cogent3#how-to-run-unit-tests)
+- [How to run unit tests in Cogent3](https://github.com/cogent3/c3dev/wiki/Development-practices-for-cogent3#how-to-run-unit-tests)
 
 You can turn the deprecation warnings into errors, which makes it
 easier to find the exact file and line:  

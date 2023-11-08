@@ -9,13 +9,13 @@ develop.**
 
 Table of contents:  
 - [How to run unit tests](#how-to-run-unit-tests)
-- [Formatting code](#formatting-code)
+- [Formatting code (linting)](#formatting-code)
 - [Keeping your feature branch updated](#keeping-your-feature-branch-updated)
 
 ## How to run unit tests  
 
 Tests should be run regularly as you develop, particularly with the test module
-relevant to the issue you are working on. Cogent3 utilises `pytest` for unit
+relevant to the issue you are working on. cogent3 utilises `pytest` for unit
 testing.  
 
 ### Running specifc test modules  
@@ -24,7 +24,7 @@ When developing, you may only want to run the test modules, for example,
 relevant to the function you are modifying:  
 
 ```bash
-$ cd path_to_cogent3/tests
+$ cd Cogent3/tests
 $ pytest test_util test_phylo.py test_recalculation.py test_format/
 ```  
 
@@ -100,7 +100,7 @@ cd path_to_cogent3/tests
 pytest
 ```  
 
-## Formatting code  
+## Formatting code (linting) 
 
 cogent3 uses [black](https://pypi.org/project/black/) for code formatting and
 [isort](https://pypi.org/project/isort/) for organising imports.

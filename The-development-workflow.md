@@ -9,6 +9,12 @@ select an issue to tackle, through to submitting your contributions for review.
 You should have already
 [[set up your development environment|How to set up your development environment]].  
 
+## Overview  
+
+![devcycle](img/dev_cycle.png)  
+
+_TODO:_ Explanation on the repo structure and branches  
+
 ## Select an issue to work on  
 
 For a first time contributor, we recommend you select an issue labelled as a
@@ -55,12 +61,21 @@ Here are some instructions and considerations when addressing specific types of
 issues:  
 - [[Adding a new feature]]  
 - [[Deprecating code]]  
-- [[Writing documentation]]   
+- [[Writing documentation]]  
 
 ## Writing the commit message  
 
 All commit messages must be succinct and informative. All commit messages must
-start with a capitalised acronym according to the numpy style guide.  
+start with a capitalised acronym according to the numpy style guide (see table
+below), followed by a colon, then the commit message.  
+
+In the commit that addresses the issue, **the commit message should include
+which issue number it fixes.** This ensures that the issue is closed
+automatically when the PR is accepted.  
+
+Some exemplar commit messages:  
+> DOC: added display of sequence features to gallery, fixes #1500
+> DOC: add more how-tos on features, fixes #1511
 
 <details>
 <summary>List of acronyms</summary>

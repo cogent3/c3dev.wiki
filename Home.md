@@ -1,7 +1,7 @@
 Welcome to the cogent3 developer guide!  
 
-If you are a first-time contributor, please read the [[Code of conduct]].
-We value the open and inclusive nature of our community and want to ensure
+**First time contributors must read the [[Code of conduct]].** We value the open
+and inclusive nature of our community and want to ensure
 that the positive culture remains as we grow!  
 
 **Getting started**  
