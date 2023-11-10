@@ -75,6 +75,7 @@ automatically when the PR is accepted.
 
 Some exemplar commit messages:  
 > DOC: added display of sequence features to gallery, fixes #1500
+
 > DOC: add more how-tos on features, fixes #1511
 
 <details>
