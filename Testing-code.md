@@ -1,5 +1,6 @@
 
 TODO: Update to `pytest`
+
 TODO: update to refer to more recent discussions on testing in python
 
 - use `numpy.testing` functions for numerical assessment
