@@ -85,6 +85,7 @@ conda activate c3dev-3.11
 
 Install cogent3 in "develop mode" with all the necessary dependencies:  
 ```bash
+cd path/to/Cogent3
 pip install flit
 flit install --deps all -s --python `which python`
 ```
