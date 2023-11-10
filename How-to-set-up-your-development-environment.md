@@ -2,6 +2,39 @@ This guide will show you how to prepare your local environment for cogent3
 development, including how to retrieve a local copy of the cogent3 codebase and
 installing the necessary tools and dependencies.  
 
+- [Choosing the right setup](#choosing-the-right-setup)
+- [How to get a local copy of the code](#how-to-get-a-local-copy-of-the-code)
+- [How to install a python version and development tools](#how-to-install-a-python-version-and-development-tools)  
+- [Testing the cogent3 development installation](#testing-the-cogent3-development-installation)
+
+## Choosing the right setup  
+
+#### I need to make small changes to documentation  
+If you are addressing issues that do not require code changes, such as small
+edits to documentation or README.md files, installing the development
+environment may not be neccessary.  
+
+In this case, you only need to [get a local copy of the code](#how-to-get-a-local-copy-of-the-code)) and skip to the following:  
+- [[The development workflow]]  
+- [[Writing documentation]]  
+
+#### Should I develop natively or with Docker?  
+For development, we currently support using a native Python environment or 
+a Docker container. There are pros and cons for both, but the short answer to 
+selecting one is:  
+
+**If you already use `conda`/`pip`/`venv`, use the native environment.**  
+
+For the native install, follow the rest of the page.
+
+Using Docker may be useful if you need to develop on a system with restricted
+permissions. In this case, it may be easier to request support for Docker
+hosting from your IT department, compared to all the components for the native
+install. These are all packaged up in the container for you.  
+
+To use Docker, refer to 
+[Developing cogent3 in a docker container](https://github.com/cogent3/c3dev/tree/develop/docker).  
+
 ## How to get a local copy of the code  
 
 We recommend
@@ -9,7 +42,7 @@ We recommend
 for the project and uploading it. It makes communicating with the repo much
 easier!  
 
-On GitHub, fork the [`cogent3`](https://github.com/cogent3/cogent3) repository.  
+On GitHub, fork the [`Cogent3`](https://github.com/cogent3/cogent3) repository.  
 
 Then, get a local copy of the forked `cogent3` repo by cloning (via ssh):  
 ```bash
@@ -70,10 +103,6 @@ output should look like:
 ```
 nox > Session test-3.11 was successful
 ```  
-
-## Using docker  
-
-See [Developing cogent3 in a docker container](https://github.com/cogent3/c3dev/tree/develop/docker).  
 
 Once your development environment is set up, you are ready to move on to
 [[The development workflow]]!
