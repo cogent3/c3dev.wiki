@@ -12,9 +12,9 @@ installing the necessary tools and dependencies.
 #### I need to make small changes to documentation  
 If you are addressing issues that do not require code changes, such as small
 edits to documentation or README.md files, installing the development
-environment may not be neccessary.  
+environment may not be necessary.  
 
-In this case, you only need to [get a local copy of the code](#how-to-get-a-local-copy-of-the-code)) and skip to the following:  
+In this case, you only need to [get a local copy of the code](#how-to-get-a-local-copy-of-the-code) and skip to the following:  
 - [[The development workflow]]  
 - [[Writing documentation]]  
 
