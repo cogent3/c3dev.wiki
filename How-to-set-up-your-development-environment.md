@@ -49,7 +49,7 @@ Then, get a local copy of the forked `cogent3` repo by cloning (via ssh):
 git clone git@github.com:<YOUR_GITHUB_USERNAME>/cogent3.git Cogent3
 ```  
 
-> **Note**
+> [!NOTE]  
 >
 > We use `Cogent3` when referring to the (root of the) repository folder and 
 `cogent3` when referring to the Python package itself, which lives in 
