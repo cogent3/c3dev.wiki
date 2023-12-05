@@ -1,9 +1,9 @@
-Welcome to the cogent3 developer guide!  
+### Welcome to the cogent3 developer guide!  
 
-> **Note**
+> [!IMPORTANT]    
 > First time contributors must read the [[Code of conduct]].  
 >
-> We value the open and inclusive nature of our community and want 
+We value the open and inclusive nature of our community and want 
 to ensure that the positive culture remains as we grow!  
 
 **Getting started**  
