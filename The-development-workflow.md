@@ -28,7 +28,7 @@ tackle it**. This is let everyone know this issue is being addressed.
 To make it easier to track the changes being made, you should work on one issue
 per branch.  
 
-On your forked `cogent3` repo create a new `feature` branch and include the
+On your forked `Cogent3` repo create a new `feature` branch and include the
 issue number:  
 ```bash
 $ git checkout -b feature/issue-<ISSUE_NUMBER>
