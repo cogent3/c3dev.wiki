@@ -60,7 +60,7 @@ To be able to sync your local changes with the original repository, specify
 a new remote `upstream` repository:  
 
 ```bash
-cd cogent3/
+cd Cogent3/
 git remote add upstream https://github.com/cogent3/cogent3.git
 ```  
 
@@ -79,15 +79,15 @@ upstream  https://github.com/cogent3/cogent3.git (push)
 Create a new conda environment with a specifc python version to develop with.
 Here, `3.11` will be used as an example:  
 ```bash
-conda create -n c3dev-3.11 python=3.11
-conda activate c3dev-3.11
+conda create -n c311 python=3.11
+conda activate c311
 ```  
 
 Install cogent3 in "develop mode" with all the necessary dependencies:  
 ```bash
 cd path/to/Cogent3
 pip install flit
-flit install --deps all -s --python `which python`
+flit install -s --python `which python`
 ```
 
 ## Testing the cogent3 development installation  
@@ -98,7 +98,7 @@ the python version specified in your conda install with:
 nox -s test-3.11
 ```  
 
-Unit tests will be run for each module, and if succesful, the final line of the
+Unit tests will be run for each module, and if successful, the final line of the
 output should look like:  
 ```
 nox > Session test-3.11 was successful
