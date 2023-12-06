@@ -88,7 +88,7 @@ should look like:
 
 ### How to run a test session  
 
-To run _all_ unit tests under python3.10:  
+To run _all_ unit tests under python 3.10:  
 ```bash
 cd path_to_cogent3
 nox -s test-3.10
@@ -96,8 +96,14 @@ nox -s test-3.10
 
 This is the same as running:  
 ```bash
-cd path_to_cogent3/tests
+cd path_to_Cogent3/tests
 pytest
+```  
+
+The test suite can be completed faster by running them in parallel with the
+`pytest-xdist` plugin. To distribute jobs to the available number of CPUs:  
+```bash
+pytest -n auto
 ```  
 
 ## Formatting code (linting) 
@@ -135,4 +141,7 @@ $ git rebase upstream/develop
 
 References:  
 - [Rebasing on main (NumPy)](https://numpy.org/doc/stable/dev/development_workflow.html#rebasing-on-main)
-- [#42 Recommended way of updating forked origin with remote](https://github.com/cogent3/c3dev/issues/42#issuecomment-1769809207)
+- [#42 Recommended way of updating forked origin with remote](https://github.com/cogent3/c3dev/issues/42#issuecomment-1769809207)  
+
+---
+↩️ Back to [[The development workflow]]
