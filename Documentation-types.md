@@ -10,7 +10,11 @@ Not all functions need all pieces. For example, data wrangling is the core-busin
 
 ## Tutorials
 
-These are our [examples](https://cogent3.org/doc/examples/index.html). These are for the user in “learning” mode, trying to understand how to stitch things together. When appropriate, these entires should cite original publications. The latter correspond to the “Explanation” diataxis (the missing 4th) type. Note that the citations should be added to the `cogent3.bib` file.
+These are our [examples](https://cogent3.org/doc/examples/index.html). These are for the user in “learning” mode, trying to understand how to stitch things together. When appropriate, these entires should cite original publications. The latter correspond to the “Explanation” diataxis (the missing 4th) type.  
+
+> [!NOTE]   
+> Only after confirming citations are not already in `cogent3.bib` should they be added to
+that file.
 
 Documentation in this section is in `Cogent3/doc/examples`. These are longer descriptions with step-by-step instructions. Here's an [example](https://cogent3.org/doc/examples/relative_rate.html).  
 
