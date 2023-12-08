@@ -9,10 +9,10 @@
 - [[Development practices for cogent3]]
 
 **Types of issues**
-- [[Deprecating code]]
 - [[Adding a new feature]]
-- [[Writing documentation]]
+- [[Deprecating code]]
+- [[Contributing documentation]]
 
-**Coding guidelines**
+**Guidelines**
 - [[Coding style]]
 - [[Testing code]]

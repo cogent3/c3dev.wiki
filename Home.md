@@ -15,7 +15,7 @@ to ensure that the positive culture remains as we grow!
 **Types of issues**  
 - [[Adding a new feature]]
 - [[Deprecating code]]
-- [[Writing documentation]]
+- [[Contributing documentation]]
 
 **Coding guidelines**  
 - [[Coding style]]
