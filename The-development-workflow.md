@@ -61,7 +61,7 @@ Here are some instructions and considerations when addressing specific types of
 issues:  
 - [[Adding a new feature]]  
 - [[Deprecating code]]  
-- [[Writing documentation]]  
+- [[Contributing documentation]]  
 
 ## Writing the commit message  
 
