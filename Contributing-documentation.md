@@ -30,7 +30,7 @@ The restructured text format allows code chunks that can be executed.
 All code to be executed is placed under a `jupyter-execute` directive.
 For example:
 
-```
+```rst
 .. jupyter-execute::
 
     from cogent3 import load_aligned_seqs
@@ -46,7 +46,7 @@ so it is available as a download for readers.
 
 All other code is placed under a `code-block` directive.
 
-```
+```rst
 .. code-block:: python
 
     from cogent3 import load_aligned_seqs
@@ -58,7 +58,7 @@ All other code is placed under a `code-block` directive.
 ## Testing code in documentation   
 
 After adding or amending code in the `.rst` files (i.e. `jupyter-execute` or
-`code-block` directives), you must test that the code is correct:
+`doctest` directives), you must test that the code is correct:
 
 ```bash
 $ cd Cogent3/doc/
@@ -77,5 +77,5 @@ $ cd Cogent3/doc
 $ make html
 ```
 
-Lastly, check that the changes look ok by inspecting the relevant `.html` files
-under `_build/html/`!  
+Lastly, check that the changes look ok by opening `_build/html/index.html` and 
+navigating to the edited page!
