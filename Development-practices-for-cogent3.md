@@ -114,7 +114,7 @@ cogent3 uses [black](https://pypi.org/project/black/) for code formatting and
 These tools should be run after making changes to the code, and before you
 are ready to commit.  
 ```bash
-cd cogent3/
+cd Cogent3/
 black .
 isort .
 ```  
@@ -122,7 +122,9 @@ isort .
 ## Updating the documentation  
 
 After making changes to the code, ensure that the documentation is updated
-with the relevant changes (if required). Documentation is stored under `doc/`.  
+with the relevant changes (if required).  
+
+See [[Contributing documentation]].
 
 ## Keeping your feature branch updated  
 
