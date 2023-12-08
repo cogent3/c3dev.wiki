@@ -8,19 +8,19 @@ We have 3 of these directly in the `cogent3` docs.
 
 Not all functions need all pieces. For example, data wrangling is the core-business of assembling pieces to do analysis. This warrants both cookbook and example entries. The likelihood modelling does not fit the cookbook well, as it integrates different components and thus requires longer form to build up to each task of interest.
 
-### Tutorials
+## Tutorials
 
 These are our [examples](https://cogent3.org/doc/examples/index.html). These are for the user in “learning” mode, trying to understand how to stitch things together. When appropriate, these entires should cite original publications. The latter correspond to the “Explanation” diataxis (the missing 4th) type. Note that the citations should be added to the `cogent3.bib` file.
 
 Documentation in this section is in `Cogent3/doc/examples`. These are longer descriptions with step-by-step instructions. Here's an [example](https://cogent3.org/doc/examples/relative_rate.html).  
 
-### How-to guides
+## How-to guides
 
 These are our [cookbook](https://cogent3.org/doc/cookbook/index.html) entries. These are very short procedural tasks with little exposition. These are for the user in “at work” mode, trying to solve a specific problem.
 
 Documentation in this section is in `Cogent3/doc/cookbook`. The documentation in this section are small code snippets showing how to do something. They show application to a common case (possibly 2), remarking on relevant parameters and pointing out any gotchas. Here's an [example](https://cogent3.org/doc/cookbook/loading_sequences.html#making-an-alignment-from-standard-python-objects).
 
-### References
+## References
 
 These are our [API docs](https://cogent3.org/doc/api/index.html#api). These are for the user in “at work” mode, trying to solve a specific problem.
 
