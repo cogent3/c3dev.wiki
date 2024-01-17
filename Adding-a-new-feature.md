@@ -15,7 +15,7 @@ Test coverage should always be checked when editing source code.
 
 To generate a local coverage report, change into the `Cogent3/tests` directory and run
 
-```python
+```bash
 $ pytest --cov-report html --cov cogent3
 ```
 
