@@ -27,12 +27,12 @@ Begin the deprecation process by adding a new callable that will
 replace the old one. Copy the contents of `old()` into a new function `new()`:  
 ```python
 def new():
-	...
-	return result
+    ...
+    return result
 
 def old():
-	...
-	return result
+    ...
+    return result
 ```
 
 `...` represents the contents of the callable.  
@@ -47,14 +47,13 @@ There are a few things required to deprecate the old callable.
 from cogent3.util import warning as c3warn
 
 def new():
-	...
-	return result
+    ...
+    return result
 
 @c3warn.deprecated_callable(version="2024.1", reason="function rename", new="new")
 def old(): # pragma: no cover
-	"""deprecated, use new"""
-	
-	return new()
+    """deprecated, use new"""	
+    return new()
 ```
 
 Decorate `old()` with `c3warn.deprecated_callable()`. This will trigger a
@@ -100,23 +99,21 @@ _TODO_
 - Refactor the function / method internals to using the new name
 - Modify the tests to using the new name
 
-### Discontinuing code  
-_TODO_  
+### Discontinuing code
 
-Leave the existing tests in place.
+Use the same decorator for deprecating code, setting `is_discontinued=True`. In the reason, indicate a replacement in another project if possible. Update the docstring to indicate this function will be removed. Add the special comment (`# pragma...`) on the function definition line.
+
+```python
+from cogent3.util import warning as c3warn
+
+@c3warn.deprecated_callable(version="2024.1", reason="use scipy.stats ... instead", is_discontinued=True)
+def t_test(): # pragma: no cover
+    """being removed"""	
+    return new()
+```
 
 Change all `cogent3` uses of the code to the replacement. For example, if we are discontinuing a `std()` function in favour of using `numpy.std()`, we replace all calls to our `std()` with calls to `numpy.std()`.
 
-Inside the function / method, do the following local import.
-
-```python
-from cogent3.util.warning import discontinued
-```
-
-_type: should be one of class, method, function, argument
-old: the old name
-new: None for discontinuing  
-version: the version by which support for the old name will be discontinued
 
 ## Development checklist  
 
