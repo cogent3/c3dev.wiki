@@ -58,7 +58,7 @@ For example, in `cogent3.app.sample`, the `omit_degenerates()` docstring contain
 
 We recommend you develop and test your examples interactively, such as in a Jupyter notebook. Then, transfer it over to the docstring. This is useful for identifying the expected output.
 
-In the docstring, lines where code should be executed should begin with `>>> `. Next, you must define the expected output on the line directly after the last line of executed code.
+In the docstring, lines where code should be executed should begin with `>>> `.  
 
 ```python
 >>> x = "Example text"
@@ -76,6 +76,8 @@ Any code that spans multiple lines must begin with `... `.
 >>> print(data)
 '{'s1': 'ACTG', 's2': 'ACTC'}'
 ```
+
+As shown in the examples above, you must define the expected output on the line directly after the last line of executed code. When sequences are output, use `print(output.to_pretty())`.  
 
 Refer to the [NumPy docstring standards](https://numpydoc.readthedocs.io/en/latest/format.html#examples) for more examples and formatting.
 
@@ -107,6 +109,7 @@ Check that the changes look ok by opening `_build/html/index.html` and navigatin
 
 Once the examples are working, and the documentation is built and all looks good, you are ready to add your contribution to the Cogent3 GitHub. Refer to [[The development workflow]] for instructions on committing your changes and submitting a pull request.  
 
+When writing your commit message for docstring example contributions, you should prefix the message with the `DOC: ...` acronym.  
 
-> [!IMPORTANT]
+> [!CAUTION]
 > Ensure that your [feature branch is up-to-date](https://github.com/cogent3/c3dev/wiki/Development-practices-for-cogent3#keeping-your-feature-branch-updated) with the `cogent3/develop` branch before submitting a PR.
