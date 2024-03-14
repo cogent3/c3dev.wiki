@@ -82,8 +82,6 @@ navigating to the edited page!
 
 ## Writing docstring examples
 
-> _"A Python docstring is a string used to document a Python module, class, function or method, so programmers can understand what it does without having to read the details of the implementation."_ - pandas docstring guide
-
 Cogent3 includes docstring examples to inform users the various ways e.g. a function can be used. The examples also inform the acceptable input arguments and expected outputs of common use cases.  
 
 See [[How‐to write docstring examples for methods and functions]] for a guide on how to contribute docstring examples.
