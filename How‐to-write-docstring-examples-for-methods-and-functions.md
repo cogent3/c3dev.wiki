@@ -4,7 +4,7 @@ TODO: Brief information on what a docstring (example) is, `.rst` format.
 
 An overview for writing and testing docstring examples is as follows:
 1. Select a method/function to document  
-2. Parameters - describe each argument to the method/function and include type hints
+2. Parameters - Check the parameter definitions are clearly written and include type hints  
 3. Examples - include example usage of the method/function
 4. Test the docstring examples with doctest
 5. Build the documentation  
@@ -31,7 +31,7 @@ For example, in `cogent3.app.sample`, the `omit_degenerates()` docstring contain
 ### How-to develop examples
 Identify working examples to include in the docstring. These should cover the intended usage of the method/function and cover various inputs that can be used. Aim to include examples that cover each parameter.
 
-A good source for examples is to check the unit tests for a method/function. Tests can be found in `Cogent3/src/tests/` under the matching module name.
+A good source for examples is to check the unit tests for a method/function. Tests can be found in `Cogent3/tests/` under the matching module name.
 
 Develop examples and check they work interactively (i.e. in a Jupyter notebook). This is useful for identifying the expected output (more details below).
 
