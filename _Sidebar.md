@@ -12,6 +12,8 @@
 - [[Adding a new feature]]
 - [[Deprecating code]]
 - [[Contributing documentation]]
+  - [[How‐to write docstring examples for methods and functions]]
+
 
 **Guidelines**
 - [[Coding style]]
