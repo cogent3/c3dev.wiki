@@ -19,7 +19,7 @@ A parameters section is likely to already exist in a method/function, which outl
 Check that:
 - All function/method arguments (parameters) are documented  
 - Each parameter has a clear, informative description of what it does, and the possible options if required  
-- Each parameter is type hinted in the docstring  
+- Each parameter is type hinted in the function signature  
 
 For method parameters, `self` does not need to be included.
 
