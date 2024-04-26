@@ -6,7 +6,7 @@ Cogent3 includes docstring examples to inform users the various ways e.g. a func
 
 The high-level process for writing and testing docstring examples is as follows:
 1. Select a method/function to document  
-2. Parameters - Check the parameter definitions are clearly written and include type hints  
+2. Parameters - Check the parameter definitions are clearly written
 3. Examples - include example usage of the method/function
 4. Test the docstring examples with `doctest`
 5. Build the documentation  
