@@ -16,7 +16,7 @@ environment may not be necessary.
 
 In this case, you only need to [get a local copy of the code](#how-to-get-a-local-copy-of-the-code) and skip to the following:  
 - [[The development workflow]]  
-- [[Writing documentation]]  
+- [[Contributing documentation]]  
 
 #### Should I develop natively or with Docker?  
 For development, we currently support using a native Python environment or 
@@ -77,10 +77,10 @@ upstream  https://github.com/cogent3/cogent3.git (push)
 ## How to install a python version and development tools  
 
 Create a new conda environment with a specifc python version to develop with.
-Here, `3.11` will be used as an example:  
+Here, `3.12` will be used as an example:  
 ```bash
-conda create -n c311 python=3.11
-conda activate c311
+conda create -n c312 python=3.12
+conda activate c312
 ```  
 
 Install cogent3 in "develop mode" with all the necessary dependencies:  
@@ -95,14 +95,22 @@ flit install -s --python `which python`
 To verify that `cogent3` has been installed correctly, run the test-suite for
 the python version specified in your conda install with:  
 ```bash
-nox -s test-3.11
+cd Cogent3/
+pytest -n auto
 ```  
 
 Unit tests will be run for each module, and if successful, the final line of the
-output should look like:  
-```
-nox > Session test-3.11 was successful
-```  
+output should have no 
 
 Once your development environment is set up, you are ready to move on to
 [[The development workflow]]!
+
+<br>
+<p align="center">
+    <b>
+        < Previous: [[Code of Conduct]] 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        Next: [[The development workflow]] >
+    </b>
+</p>
