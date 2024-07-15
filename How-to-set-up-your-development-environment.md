@@ -100,7 +100,7 @@ pytest -n auto
 ```  
 
 Unit tests will be run for each module, and if successful, the final line of the
-output should have no 
+output should have no fails. (xfails are permitted)
 
 Once your development environment is set up, you are ready to move on to
 [[The development workflow]]!
