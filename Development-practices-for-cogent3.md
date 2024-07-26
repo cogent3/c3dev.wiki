@@ -108,15 +108,13 @@ pytest -n auto
 
 ## Formatting code (linting) 
 
-cogent3 uses [black](https://pypi.org/project/black/) for code formatting and
-[isort](https://pypi.org/project/isort/) for organising imports.
+cogent3 uses [ruff](https://pypi.org/project/ruff/) for code formatting.
 
 These tools should be run after making changes to the code, and before you
 are ready to commit.  
 ```bash
 cd Cogent3/
-black .
-isort .
+ruff check --select I --fix . && ruff format .
 ```  
 
 ## Updating the documentation  
