@@ -1,5 +1,3 @@
-**WIP**
-
 New methods and functions should be fully type hinted (where possible) and have
 docstrings. Adhere to the [[Coding style]] guidelines for code and docstrings.  
 
@@ -21,4 +19,4 @@ $ pytest --cov-report html --cov cogent3
 
 Open `htmlcov/index.html` and navigate via the web page to the line(s) edited and check coverage there.
 
-If the code is not tested, please make a note in the PR or confirm on the related issue.
+If the code is not tested, write a test! Please note any new code lacking coverage in the PR or on the related issue.
