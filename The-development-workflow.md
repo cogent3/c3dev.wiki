@@ -13,8 +13,6 @@ You should have already
 
 ![devcycle](img/dev_cycle.png)  
 
-_TODO:_ Explanation on the repo structure and branches  
-
 ## Select an issue to work on  
 
 For a first time contributor, we recommend you select an issue labelled as a
