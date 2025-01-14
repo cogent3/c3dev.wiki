@@ -9,7 +9,7 @@ installing the necessary tools and dependencies.
 
 ## Choosing the right setup  
 
-#### I need to make small changes to documentation  
+#### I need to make small changes to the documentation  
 If you are addressing issues that do not require code changes, such as small
 edits to documentation or README.md files, installing the development
 environment may not be necessary.  
@@ -76,7 +76,7 @@ upstream  https://github.com/cogent3/cogent3.git (push)
 
 ## How to install a python version and development tools  
 
-Create a new conda environment with a specifc python version to develop with.
+Create a new conda environment with a specific Python version to develop with.
 Here, `3.12` will be used as an example:  
 ```bash
 conda create -n c312 python=3.12
@@ -92,7 +92,7 @@ flit install -s --python `which python`
 
 ## Testing the cogent3 development installation  
 
-To verify that `cogent3` has been installed correctly, run the test-suite for
+To verify that `cogent3` has been installed correctly, run the test suite for
 the python version specified in your conda install with:  
 ```bash
 cd Cogent3/
@@ -100,7 +100,7 @@ pytest -n auto
 ```  
 
 Unit tests will be run for each module, and if successful, the final line of the
-output should have no fails. (xfails are permitted)
+output should have no failures. (xfails are permitted)
 
 Once your development environment is set up, you are ready to move on to
 [[The development workflow]]!
